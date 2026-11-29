@@ -1,6 +1,6 @@
 module github.com/osmosis-labs/osmosis/v11
 
-go 1.18
+go 1.24
 
 require (
 	github.com/CosmWasm/wasmd v0.27.0
@@ -176,7 +176,7 @@ require (
 	github.com/julz/importas v0.1.0 // indirect
 	github.com/kisielk/errcheck v1.6.2 // indirect
 	github.com/kisielk/gotool v1.0.0 // indirect
-	github.com/klauspost/compress v1.15.9 // indirect
+	github.com/klauspost/compress v1.18.7 // indirect
 	github.com/kulti/thelper v0.6.3 // indirect
 	github.com/kunwardeep/paralleltest v1.0.6 // indirect
 	github.com/kyoh86/exportloopref v0.1.8 // indirect
